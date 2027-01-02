@@ -313,6 +313,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "itertools"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8"
+dependencies = [
+ "either",
+]
+
+[[package]]
 name = "itoa"
 version = "1.0.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -329,7 +338,7 @@ dependencies = [
  "float-cmp",
  "geo",
  "geo-types",
- "itertools",
+ "itertools 0.15.0",
  "log",
  "ordered-float",
  "rayon",
@@ -680,12 +689,12 @@ checksum = "67b1b7a3b5fe4f1376887184045fcf45c69e92af734b7aaddc05fb777b6fbd03"
 [[package]]
 name = "sparrow"
 version = "0.3.0"
-source = "git+https://github.com/JeroenGar/sparrow.git?rev=b8ef03312b7a195895f6c5332c6674dd78420ede#b8ef03312b7a195895f6c5332c6674dd78420ede"
+source = "git+https://github.com/JeroenGar/sparrow.git?rev=07f8bf53dc4d517f2b7c18a07047365e80a2c0d9#07f8bf53dc4d517f2b7c18a07047365e80a2c0d9"
 dependencies = [
  "anyhow",
  "float-cmp",
  "getrandom",
- "itertools",
+ "itertools 0.16.0",
  "jagua-rs",
  "log",
  "numfmt",
